@@ -1,52 +1,42 @@
-<div align="center">
-<img height="150" src="banner.jpg"/>
-</div>
+<table>
+<tr>
+<td valign="top" width="45%">
 
-# <img width="30px" margin="0px" src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif"> I am:
-&emsp; 💼 Applied AI Dev @ Autodesk | Prev @ Kinaxis, Dayforce, Trend Micro, Clincove (Startup), Ideabytes 
-<br>&emsp; 💡 CTO @ 4Ummah
-<br>&emsp; 💻 CS Graduate and Teaching Assistant @ Carleton University
-<br>
-# <img width="30px" margin="0px" src="https://cdn.pixabay.com/animation/2023/06/13/15/12/15-12-34-590_512.gif"> Reach Out!:
+### Hey, I'm Taseen 👋
 
-&emsp; :email: **Email:** You can reach out at taseen.waseq@gmail.com 
-<br>&emsp; 🔵 **LinkedIn:** Wanna learn more about me? Checkout my [LinkedIn](https://www.linkedin.com/in/taseenw/).
-<br>&emsp; 📄 **Resume:** Feel free to check out my resume [HERE](https://taseenw.github.io/Personal-Portfolio/assets/Taseen_W_Resume.pdf).
-<br>
+Software engineer with a growing focus on AI tooling and applied ML.
 
-# Languages / Frameworks
-<code><img height="30" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"></code>
-<code><img height="30" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"></code>
-<code><img height="30" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white"></code>
-<br><br>
-<code><img height="30" src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"></code>
-<br>
-<code><img height="30" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white"></code>
+`role` Software Engineer @ Autodesk
+`also` CTO @ 4ummah
+`edu` Carleton University, CS
 
+<sub>Previously: Kinaxis, Dayforce, Trend Micro, Clincove, Ideabytes</sub>
 
+[🌐 Portfolio](https://taseenw.me) &nbsp;|&nbsp;
+[💼 LinkedIn](https://www.linkedin.com/in/taseenw/) &nbsp;|&nbsp;
+[📄 Resume](https://taseenw.me/assets/Taseen_W_Resume.pdf) &nbsp;|&nbsp;
+[✉️ Email](mailto:taseen.waseq@gmail.com)
 
-# Databases
+</td>
+<td valign="top" width="55%">
 
-<code><img height="30" src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white"></code>
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=taseenw&show_icons=true&theme=dark_dimmed&hide_border=true&bg_color=0d1117&title_color=6f9bff&icon_color=6f9bff&text_color=c9d1d9)
 
-# Tools / Technologies
-<code><img height="30" src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/Cypress-69D3A7?logo=cypress&logoColor=fff"></code>
-<code><img height="30" src="https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white)"></code>
-<br>
-<code><img height="30" src="https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"></code>
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=taseenw&theme=dark&hide_border=true&background=0d1117&ring=6f9bff&fire=6f9bff)
 
+</td>
+</tr>
+</table>
+
+#### 🧑‍💻 Languages
+![](https://skillicons.dev/icons?i=py,ts,js,java,cpp,c,cs,php)
+
+#### 🤖 AI & agent tooling
+![Claude Code](https://img.shields.io/badge/Claude_Code-161b22?style=flat-square&logo=claude&logoColor=6f9bff)
+![Cursor](https://img.shields.io/badge/Cursor-161b22?style=flat-square&logo=cursor&logoColor=6f9bff)
+![Codex](https://img.shields.io/badge/Codex-161b22?style=flat-square&logo=openai&logoColor=6f9bff)
+![Vertex AI](https://img.shields.io/badge/Vertex_AI-161b22?style=flat-square&logo=googlecloud&logoColor=6f9bff)
+<br><sub>+ Agent Workflows · Agent ADK · Langfuse</sub>
+
+#### 🛠️ Frameworks & infra
+![](https://skillicons.dev/icons?i=react,angular,nodejs,docker,kubernetes,git,postgres,mysql,mongodb,azure,aws,gcp)
