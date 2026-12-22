@@ -1,6 +1,6 @@
-<table>
+<table border="0" cellspacing="0" cellpadding="0">
 <tr>
-<td valign="top" width="52%">
+<td valign="top" width="52%" style="border:none">
 
 ### Hey, I'm Taseen 👋
 
@@ -18,7 +18,12 @@ Software engineer focused on AI tooling and applied ML.
 [![Email](https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Email-161b22?style=flat-square)](mailto:taseen.waseq@gmail.com)
 
 </td>
-<td valign="top" width="48%">
+<td valign="top" width="1%" style="border:none">
+
+<img width="100%" alt="" src="assets/divider.svg">
+
+</td>
+<td valign="top" width="47%" style="border:none">
 
 <img width="100%" alt="Contributions in the last year" src="assets/contributions.svg">
 
