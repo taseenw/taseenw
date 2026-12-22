@@ -1,10 +1,10 @@
 <table>
 <tr>
-<td valign="top" width="45%">
+<td valign="top" width="52%">
 
 ### Hey, I'm Taseen 👋
 
-Software engineering with a focus on AI tooling and applied ML.
+Software engineer focused on AI tooling and applied ML.
 
 `role` Software Engineer @ Autodesk
 <br>`also` CTO @ 4ummah
@@ -18,9 +18,9 @@ Software engineering with a focus on AI tooling and applied ML.
 [![Email](https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Email-161b22?style=flat-square)](mailto:taseen.waseq@gmail.com)
 
 </td>
-<td valign="top" width="55%">
+<td valign="top" width="48%">
 
-<img width="100%" alt="Contributions in the last year" src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=taseenw&theme=ocean&stats=true">
+<img width="100%" alt="Contributions in the last year" src="assets/contributions.svg">
 
 </td>
 </tr>
