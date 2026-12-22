@@ -1,7 +1,3 @@
-<table>
-<tr>
-<td valign="top" width="45%">
-
 ### Hey, I'm Taseen 👋
 
 Software engineer with a growing focus on AI tooling and applied ML.
@@ -17,14 +13,7 @@ Software engineer with a growing focus on AI tooling and applied ML.
 [![Resume](https://img.shields.io/badge/%F0%9F%93%84_Resume-161b22?style=flat-square)](https://taseenw.me/assets/Taseen_W_Resume.pdf)
 [![Email](https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Email-161b22?style=flat-square)](mailto:taseen.waseq@gmail.com)
 
-</td>
-<td valign="top" width="55%">
-
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=taseenw&theme=dark&hide_border=true&background=0d1117&ring=6f9bff&fire=6f9bff)
-
-</td>
-</tr>
-</table>
+![2026 contributions](https://activity-graph.vercel.app/graph?username=taseenw&year=2026&bg_color=0d1117&color=6f9bff&line=6f9bff&point=ffffff&area=true&hide_border=true&custom_title=2026%20Activity)
 
 #### 🧑‍💻 Languages
 ![](https://skillicons.dev/icons?i=py,ts,js,java,cpp,c,cs,php)
