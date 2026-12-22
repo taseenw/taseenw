@@ -4,7 +4,7 @@
 
 ### Hey, I'm Taseen 👋
 
-Software engineer with a growing focus on AI tooling and applied ML.
+Software engineering with a focus on AI tooling and applied ML.
 
 `role` Software Engineer @ Autodesk
 <br>`also` CTO @ 4ummah
@@ -20,7 +20,7 @@ Software engineer with a growing focus on AI tooling and applied ML.
 </td>
 <td valign="top" width="55%">
 
-<img width="100%" alt="Contributions in the last year" src="https://commitpulse.vercel.app/api/streak?user=taseenw&bg=0a0d12&accent=6f9bff&text=e8ebf0">
+<img width="100%" alt="Contributions in the last year" src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=taseenw&theme=ocean&stats=true">
 
 </td>
 </tr>
