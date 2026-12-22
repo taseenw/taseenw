@@ -13,7 +13,7 @@ Software engineer with a growing focus on AI tooling and applied ML.
 [![Resume](https://img.shields.io/badge/%F0%9F%93%84_Resume-161b22?style=flat-square)](https://taseenw.me/assets/Taseen_W_Resume.pdf)
 [![Email](https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Email-161b22?style=flat-square)](mailto:taseen.waseq@gmail.com)
 
-![2026 contributions](https://activity-graph.vercel.app/graph?username=taseenw&year=2026&bg_color=0d1117&color=6f9bff&line=6f9bff&point=ffffff&area=true&hide_border=true&custom_title=2026%20Activity)
+<img width="700" alt="Contributions in the last year" src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=taseenw&theme=ocean&stats=true">
 
 #### 🧑‍💻 Languages
 ![](https://skillicons.dev/icons?i=py,ts,js,java,cpp,c,cs,php)
